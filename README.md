@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg" alt="Zeynep Vuslat Solmaz: Computer Engineering student at Kocaeli University. Computer vision, autonomous systems and embedded software. 2nd place in Türkiye at Teknofest 2025 (AUV), 3rd place at YAZGİT Hackathon, interned at ASELSAN and Kale Jet Engines." width="100%">
+  <img src="gece-karti.svg" alt="Zeynep Vuslat Solmaz: Computer Engineering student at Kocaeli University. Computer vision, autonomous systems and embedded software. 2nd place in Türkiye at Teknofest 2025 (AUV), 3rd place at YAZGİT Hackathon, interned at ASELSAN and Kale Jet Engines." width="100%">
 </p>
 
 <p align="center">
